@@ -1,0 +1,31 @@
+package Negocio;
+public class Propietario {
+    private String cedula;
+    private String nombre;
+    private String telefono;
+    public Propietario(String cedula, String nombre, String telefono) {
+        this.cedula = cedula;
+        this.nombre = nombre;
+        this.telefono = telefono;
+    }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+    public String getCedula() {
+        return cedula;
+    }
+    public String getNombre() {
+        return nombre;
+    }
+    public String getTelefono() {
+        return telefono;
+    }
+    @Override
+    public String toString(){
+        return "\nCedula: "+cedula+"\nNombre: "+nombre+"\nTelefono: "+telefono;
+    }
+}
+
